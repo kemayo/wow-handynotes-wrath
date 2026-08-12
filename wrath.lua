@@ -604,3 +604,19 @@ if WOW_PROJECT_ID ~= WOW_PROJECT_MAINLINE then
         }, FLIGHTMASTER)
     end
 end
+
+do
+    local RUNEFORGE = {
+        label="{spell:439568:Runeforge}",
+        requires=ns.conditions.Class("DEATHKNIGHT"),
+        atlas="ClassOverlay-Rune", scale=1.2,
+        minimap=true,
+    }
+    ns.RegisterPoints(118, { -- Icecrown
+        [44791989] = RUNEFORGE,
+        [60576217] = RUNEFORGE,
+    })
+    ns.RegisterPoints(186, { -- Icecrown Citadel: The Lower Citadel
+        [43572195] = RUNEFORGE,
+    })
+end
